@@ -162,6 +162,7 @@ internal sealed class SettingsForm : Form
             Margin = new Padding(0, 8, 0, 0),
         };
         var close = new Button { Text = "Close", AutoSize = true, DialogResult = DialogResult.Cancel };
+        close.Click += (_, _) => Close();
         var save = new Button { Text = "Save", AutoSize = true };
         var github = new Button { Text = "GitHub", AutoSize = true };
         github.Click += (_, _) =>
